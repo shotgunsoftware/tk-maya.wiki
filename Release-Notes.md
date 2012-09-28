@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.0
+PySide, Windows Bug fixes and new menu handling.
+
+This release contains several major changes and enables new functionality for Apps.
+
+* The engine now comes bundled with PySide, allowing Apps to use QT for UIs and integration.
+* We have included a Maya patch which resolves the issue with delays at startup when Tank 
+  was connecting to a hosted Shotgun.
+* The menu has been reorganized and improved.
+
 # v0.1.0
 First Release with the new Tank API.
 
