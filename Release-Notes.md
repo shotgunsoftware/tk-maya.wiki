@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.2
+Misc compatibility tweaks
+
+*Details:*
+* Now uses the Tank QT foundation
+* Added deprecation messages for the engine queue
+* Updated manifest to require core v0.12.5
+
 # v0.2.1
 Added support for code reload.
 
@@ -21,6 +29,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
