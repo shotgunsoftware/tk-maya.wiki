@@ -10,6 +10,7 @@ Misc compatibility tweaks
 * Now uses the Tank QT foundation
 * Added deprecation messages for the engine queue
 * Updated manifest to require core v0.12.5
+* Work area parmaeter can now be left out, in that case, the maya project is not set. 
 
 # v0.2.1
 Added support for code reload.
