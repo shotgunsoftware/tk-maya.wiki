@@ -1,19 +1,17 @@
 The Maya engine contains a standard platform for integrating Tank Apps into Maya.
-It is light weight and straight forward and adds a Tank menu to the maya menu.
+It is lightweight and straight forward and adds a Tank menu to the maya menu.
 
 <center>
 ![Maya Menu](images/maya_menu.png) 
 </center>
     
-    
+
     
 # Information for App Developers
     
-## Context tracking   
+## PySide
 
-The Maya Engine will switch context automatically when files are loaded. Whenever a file is loaded,
-the engine will look at the file, try and resolve a context from it. Since the Maya engine also 
-actively sets the currently shotgun project, this may change when a file is opened.
+The Tank Maya Engine contains a PySide installation, and will activate this whenever this is necessary. 
 
 ## Maya Project Management
 
