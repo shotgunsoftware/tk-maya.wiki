@@ -1,5 +1,5 @@
 The Maya engine contains a standard platform for integrating Shotgun Apps into Maya.
-It is lightweight and straight forward and adds a Shotgun menu to the maya menu.
+It is lightweight and straight forward and adds a Shotgun menu to the Maya menu.
 
 <center>
 ![Maya Menu](images/maya_menu.png) 
@@ -11,7 +11,7 @@ It is lightweight and straight forward and adds a Shotgun menu to the maya menu.
     
 ## PySide
 
-The Shotgun Pipeline Toolkit Maya Engine contains a PySide installation, and will activate this whenever this is necessary. 
+The Maya Engine contains a PySide installation, and will activate this whenever this is necessary. 
 
 ## Maya Project Management
 
