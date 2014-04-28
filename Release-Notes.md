@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.0
+Added a new version of PySide, targeting Maya 2013 on Windows x64.
+
+*Details:*
+This resolves some instability issues which were observed with the previous version of PySide
+that was used. Before, the same version of PySide was used for both Maya 2012 and 2013 on Windows.
+This release adds a specific version of the PySide binaries which specifically targets Maya 2013.
+
 # v0.3.10
 Now starts up properly with maya 2014 service packs.
 
@@ -87,6 +95,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
