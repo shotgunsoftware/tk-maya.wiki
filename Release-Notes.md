@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.1
+Added support for Maya 2015.
+
+*Details:*
+- Maya 2015 is now officially supported by Toolkit.
+- Unsupported versions no longer cause Toolkit not to load but instead present a warning to the user.
+- Added a setting to allow Toolkit to be used with future unsupported versions if needed.
+
 # v0.4.0
 Added a new version of PySide, targeting Maya 2013 on Windows x64.
 
@@ -95,6 +103,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
