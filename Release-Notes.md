@@ -6,15 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.4.7
 Updated logging to always run on the main thread
 
-*Details:*
-
 
 
 
 # v0.4.6
 Update Maya version compatibility to include 2016
-
-*Details:*
 
 
 
