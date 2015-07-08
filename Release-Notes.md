@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.0
+Added panel support
+
+*Details:*
+
+This implements the standard toolkit panel  interface and allows Toolkit apps to dock themselves into the Maya user interface.
+
+
 # v0.4.7
 Updated logging to always run on the main thread
 
@@ -142,6 +150,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
