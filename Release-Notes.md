@@ -11,14 +11,6 @@ Added panel support
 This implements the standard toolkit panel interface and allows Toolkit apps to dock themselves into the Maya user interface.
 
 
-# v0.5.0
-Added panel support
-
-*Details:*
-
-This implements the standard toolkit panel  interface and allows Toolkit apps to dock themselves into the Maya user interface.
-
-
 # v0.4.7
 Updated logging to always run on the main thread
 
