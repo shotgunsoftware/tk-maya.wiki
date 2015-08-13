@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.2
+**2015-Aug-13**
+
+Replaced evalDeferred with a single-shot QTimer to avoid issue where evalDeferred callback was being executed multiple times
+
+*Details:*
+
+- In certain situations, a callback executed through evalDeferred was run a second time, possibly from the event loop of the modal dialog that the first execution created.
+- This change avoids this situation which was leading to instability
+
+
 # v0.5.1
 Added panel support
 
@@ -150,6 +161,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
