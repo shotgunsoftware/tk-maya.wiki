@@ -12,6 +12,8 @@ Logging using `engine.log_*` is no longer blocking.
 
 A deadlock would occur when a background thread was logging through the engine's `log` methods while the main thread was waiting for the background thread to complete.
 
+**Note that this fix requires Core API 0.16.35.**
+
 # v0.5.3
 **2015-Nov-23**
 
