@@ -3,10 +3,19 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.4
+**2015-Nov-27**
+
+Logging using `engine.log_*` is no longer blocking.
+
+*Details:*
+
+A deadlock would occur when a background thread was logging through the engine's `log` methods while the main thread was waiting for the background thread to complete.
+
 # v0.5.3
 **2015-Nov-23**
 
-tweaked panel implementation to be core compliant
+Tweaked panel implementation to be core compliant
 
 # v0.5.2
 **2015-Aug-13**
