@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.5
+**2016-Feb-18**
+
+Adds a call to log a user metric for the DCC version
+
 # v0.5.4
 **2015-Nov-27**
 
@@ -177,6 +182,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
