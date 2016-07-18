@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.7
+**2016-Jul-18**
+
+Adds support for Maya 2017.
+
+*Details:*
+
+This release adds support for Maya 2017. Note that it requires core v0.18.8 or above.
+
+
 # v0.5.6
 **2016-Jun-30**
 
@@ -187,6 +197,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
