@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.9
+**2016-Jul-27**
+
+Preliminary release for Maya 2017
+
+*Details:*
+
+This is the first release of the Maya engine for Maya 2017. It supports all our applications, but there are still some issues with the Publish tool and the Shotgun Panel.
+
+
 # v0.5.8
 **2016-Jul-20**
 
@@ -202,6 +212,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
