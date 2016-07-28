@@ -3,6 +3,23 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.10
+**2016-Jul-28**
+
+Add the ability to run a series of app instance commands at engine startup.
+
+*Details:*
+
+When the engine starts up, it will run the series of app instance commands listed in the new run_at_startup setting of the environment configuration file.
+
+For example, adding the following configuration setting will make the engine launch the Shotgun panel automatically:
+
+    run_at_startup:
+      - {app_instance: tk-multi-shotgunpanel, name: }
+
+File info.yml provides more information about run_at_startup setting.
+
+
 # v0.5.9
 **2016-Jul-27**
 
@@ -212,6 +229,8 @@ First Release with the new Tank API.
 
 # v0.0.1
 Initial release to the App Store.
+
+
 
 
 
