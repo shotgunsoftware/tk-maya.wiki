@@ -10,14 +10,14 @@ Add the ability to run a series of app instance commands at engine startup.
 
 *Details:*
 
-When the engine starts up, it will run the series of app instance commands listed in the new run_at_startup setting of the environment configuration file.
+When the engine starts up, it will run the series of app instance commands listed in the new 'run_at_startup' setting of the environment configuration file.
 
 For example, adding the following configuration setting will make the engine launch the Shotgun panel automatically:
 
     run_at_startup:
       - {app_instance: tk-multi-shotgunpanel, name: ''}
 
-File info.yml provides more information about run_at_startup setting.
+File 'info.yml' provides more information about 'run_at_startup' setting.
 
 
 # v0.5.9
