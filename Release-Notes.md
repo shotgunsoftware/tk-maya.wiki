@@ -15,7 +15,7 @@ When the engine starts up, it will run the series of app instance commands liste
 For example, adding the following configuration setting will make the engine launch the Shotgun panel automatically:
 
     run_at_startup:
-      - {app_instance: tk-multi-shotgunpanel, name: }
+      - {app_instance: tk-multi-shotgunpanel, name: ''}
 
 File info.yml provides more information about run_at_startup setting.
 
