@@ -33,7 +33,12 @@ This is the first release of the Maya engine for Maya 2017. It supports all our 
 # v0.5.8
 **2016-Jul-20**
 
-Panel UIs are now raised upon creation or activation.
+Docked panels are now raised upon creation or activation.
+
+*Details:*
+
+When docking an app widget in a Maya panel, the docked panel window is raised to the top dock tab.
+
 
 # v0.5.7
 **2016-Jul-18**
