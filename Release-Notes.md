@@ -6,11 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.7.9
 **2016-Dec-06**
 
-Jump
+'Jump to File System' available only when there are some file system locations.
 
 *Details:*
 
-Add Shotgun context menu item Jump to File System only when there are some file system locations.
+Add Shotgun context menu item 'Jump to File System' only when there are some file system locations.
 
 
 # v0.7.8
