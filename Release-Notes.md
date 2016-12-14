@@ -8,6 +8,16 @@ questions about a particular release, don't hesitate to contact our support team
 
 Capture and recall Maya engine panel state in Maya 2017.
 
+*Details:*
+
+The opened Shotgun app panels docked in a Maya 2017 workspace are restored to their saved locations:
+
+- when the user switches back to this workspace after displaying another workspace,
+- when the user restarts Maya and the tk-maya engine is rebooted.
+
+When switching from one workspace to another, the opened Shotgun app panels retain their current UI states.
+
+
 # v0.7.9
 **2016-Dec-06**
 
