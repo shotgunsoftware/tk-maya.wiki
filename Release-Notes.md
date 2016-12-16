@@ -8,11 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Capture and recall Maya engine panel state in Maya 2017.
 
-# v0.7.10
-**2016-Dec-14**
-
-Capture and recall Maya engine panel state in Maya 2017.
-
 *Details:*
 
 The opened Shotgun app panels docked in a Maya 2017 workspace are restored to their saved locations:
