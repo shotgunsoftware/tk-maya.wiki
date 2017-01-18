@@ -8,11 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Fix Shotgun app panel restoring and sizing issues in Maya 2017.
 
-# v0.7.13
-**2017-Jan-17**
-
-Fix Shotgun app panel restoring and sizing issues in Maya 2017.
-
 *Details:*
 
 - When the engine is started, restore the persisted Shotgun app panels into their Maya workspace controls in the active Maya 2017 workspace.
