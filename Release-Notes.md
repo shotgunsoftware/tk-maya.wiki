@@ -8,11 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Fix an error when opening Shotgun panel twice in Maya 2017.
 
-# v0.7.15
-**2017-Jan-31**
-
-Fix an error when opening Shotgun panel twice in Maya 2017.
-
 # v0.7.14
 **2017-Jan-18**
 
