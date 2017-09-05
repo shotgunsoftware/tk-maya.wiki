@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.8.2
+**2017-Sep-05**
+
+- Now prevents duplicate Shotgun menus from being created when in a disabled state. If a file was opened that caused the engine to go into its disabled state, further opening of non shotgun files would cause duplicate menus to be created.
+- Now restores the normal Shotgun menu after leaving a disabled state. Previously if a valid Shotgun file was opened whilst being in a disabled state, it would not restore the normal Shotgun menu listing all the apps.
+
 # v0.8.1
 **2017-Jun-29**
 
