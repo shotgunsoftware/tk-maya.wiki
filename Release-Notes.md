@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.8.3
+**2017-Sep-21**
+
+Maya 2018 Windows compatibility.
+
+*Details:*
+
+We have an issue where it is possible to deadlock Maya on import of QtWebEngineWidgets. If we know we are in 2018 on Windows, we set an environment variable that tells tk-core to not import that submodule of PySide2.
+
 # v0.8.2
 **2017-Sep-05**
 
