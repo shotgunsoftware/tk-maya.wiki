@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.9.4
+**2018-Oct-11**
+
+Fixes a stability issue on Maya launch.
+
+*Details:*
+
+The plugin's bootstrap routine contained a thread safety problem related to progress reporting. This logic is now  always run on the main thread to improve stability during bootstrap.
+
 # v0.9.3
 **2018-May-11**
 
