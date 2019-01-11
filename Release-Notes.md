@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.9.5
+**2019-Jan-11**
+
+Automatic context switching bug fix.
+
+*Details:*
+
+Fixes a bug with the `automatic_context_switch` setting, where if you changed from an environment where automatic context switching was disabled to one where it was enabled then it would throw an error. It also fixes an issue with it going the other way, where if you went from an environment with it enabled to one where it was disabled, where it wouldn't disable it.
+*All thanks goes to KP for submitting this fix to us.*
+
 # v0.9.4
 **2018-Oct-11**
 
