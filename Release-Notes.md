@@ -8,7 +8,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 Adds Python 3 support and converts from pymel usage.
 
-**Details**
+*Details*
 
 Converts pymel API usage by the engine over to using native Maya APIs. This may improve performance on starting up the engine. Big thanks to Unai Martínez Barredo for helping with this conversion. 
 
