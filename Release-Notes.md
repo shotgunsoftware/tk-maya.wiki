@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.10.0
+**2020-Mar-12**
+
+Adds Python 3 support and converts from pymel usage.
+
+**Details**
+
+Converts pymel API usage by the engine over to using native Maya APIs. This may improve performance on starting up the engine. Big thanks to Unai Martínez Barredo for helping with this conversion. 
+
 # v0.9.10
 **2020-Jan-15**
 
