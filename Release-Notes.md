@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.11.8
 **2023-Dec-20**
 
-Fixes a RuntimeError that occurred on Windows when network paths were erroneously double-escaped while setting the Maya Project.
+Fixes a RuntimeError that occurred on Windows when network paths were double-escaped while setting the Maya Project.
 
 # v0.11.7
 **2023-Sep-26**
