@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.13.3
-**2024-Sep-10**
+**2024-Dec-2**
 
 Support minimize button for Toolkit dialogs on Maya.
 
