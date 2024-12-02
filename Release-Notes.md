@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.13.3
 **2024-Dec-2**
 
-Support minimize button for Toolkit dialogs on Maya.
+Support minimize button for Toolkit dialogs on Maya for Windows.
 
 _Details:_
 
